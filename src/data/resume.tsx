@@ -119,6 +119,30 @@ export const DATA = {
     }
   ],
   projects: [
+        {
+      title: "NusaDigital — Digital Agency & Ordering Website",
+      href: "https://nusdigital.freedev.app/",
+      dates: "Dec 2026",
+      active: true,
+      description:
+        "A custom-coded WordPress company profile and digital service ordering website built from scratch without page builders. Features a dynamic promo banner, service package catalog, responsive mobile-first layout, and an admin-manageable Theme Customizer.",
+      technologies: [
+        "WordPress",
+        "PHP",
+        "CSS3",
+        "JavaScript",
+        "Laragon",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://nusdigital.freedev.app/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/nusadigital.png", // Ganti dengan path screenshot tampilan web NusaDigital
+      video: "",
+    },
     {
       title: "Sistem Rekomendasi Penginapan Surakarta",
       href: "https://github.com/reinzzy/rekomendasi-kbf", // Ganti dengan link repo aslimu
