@@ -119,10 +119,41 @@ export const DATA = {
     }
   ],
   projects: [
+    {
+      title: "Logistics Weather Pipeline — Automated ETL & AI Delay Prediction",
+      href: "https://logistics-weather-pipeline-dashboar.vercel.app/", // Ganti dengan URL Vercel/GitHub Pages live demo jika sudah di-deploy
+      dates: "Dec 2026",
+      active: true,
+      description:
+        "An automated end-to-end data pipeline and AI prediction system that collects real-time weather data for Central Java distribution routes via Open-Meteo API, validates and stores records in SQLite, and forecasts delivery delay risks using a Scikit-Learn Random Forest model. Runs hourly via GitHub Actions and serves live route risk metrics on a responsive web dashboard.",
+      technologies: [
+        "Python",
+        "Pandas",
+        "Scikit-Learn",
+        "SQLite",
+        "GitHub Actions",
+        "Open-Meteo API",
+        "JavaScript",
+      ],
+      links: [
         {
+          type: "Website",
+          href: "https://logistics-weather-pipeline-dashboar.vercel.app/",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/reinzzy/logistics-weather-pipeline",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/logistics-weather-pipeline.png",
+      video: "",
+    },
+    {
       title: "NusaDigital — Digital Agency & Ordering Website",
       href: "https://nusdigital.freedev.app/",
-      dates: "Dec 2026",
+      dates: "Nov 2026",
       active: true,
       description:
         "A custom-coded WordPress company profile and digital service ordering website built from scratch without page builders. Features a dynamic promo banner, service package catalog, responsive mobile-first layout, and an admin-manageable Theme Customizer.",
